@@ -1,0 +1,22 @@
+|--- Số xe bán H1 <= 6.50
+|   |--- Số xe bán H1 <= 4.50
+|   |   |--- Số xe bán H1 <= 3.50
+|   |   |   |--- class: Bình thường
+|   |   |--- Số xe bán H1 >  3.50
+|   |   |   |--- class: Bình thường
+|   |--- Số xe bán H1 >  4.50
+|   |   |--- Số xe bán H1 <= 5.50
+|   |   |   |--- class: Bình thường
+|   |   |--- Số xe bán H1 >  5.50
+|   |   |   |--- class: Bình thường
+|--- Số xe bán H1 >  6.50
+|   |--- Số xe bán H1 <= 10.50
+|   |   |--- Số xe bán H1 <= 8.50
+|   |   |   |--- class: Hiệu suất cao
+|   |   |--- Số xe bán H1 >  8.50
+|   |   |   |--- class: Hiệu suất cao
+|   |--- Số xe bán H1 >  10.50
+|   |   |--- Số xe bán H1 <= 13.50
+|   |   |   |--- class: Hiệu suất cao
+|   |   |--- Số xe bán H1 >  13.50
+|   |   |   |--- class: Hiệu suất cao
