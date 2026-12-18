@@ -1,0 +1,4 @@
+|--- Số xe bán H1 <= 6.50
+|   |--- class: Bình thường
+|--- Số xe bán H1 >  6.50
+|   |--- class: Hiệu suất cao

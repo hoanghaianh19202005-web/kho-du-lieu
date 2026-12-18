@@ -1,0 +1,7 @@
+﻿experiment,regime,regime_vi,max_depth,min_samples_leaf,actual_depth,n_leaves,cv5_r2,train_r2,test_r2,test_mae_usd,test_rmse_usd
+TN1_NoLeakage,NoLeakage,Dự báo không rò rỉ (ẩn Commission Rate),4,50,4,16,0.6051,0.6064,0.6083,745.52,921.49
+TN2_NoLeakage,NoLeakage,Dự báo không rò rỉ (ẩn Commission Rate),7,20,7,124,0.6033,0.6106,0.6077,744.92,922.21
+TN3_NoLeakage,NoLeakage,Dự báo không rò rỉ (ẩn Commission Rate),12,5,12,1797,0.5665,0.6406,0.5762,765.67,958.52
+TN1_FormulaApprox,FormulaApprox,Kiểm thử xấp xỉ hàm nhân P*R (có Commission Rate),4,50,4,16,0.937,0.9381,0.9374,295.54,368.35
+TN2_FormulaApprox,FormulaApprox,Kiểm thử xấp xỉ hàm nhân P*R (có Commission Rate),7,20,7,128,0.9918,0.9921,0.9918,105.77,133.06
+TN3_FormulaApprox,FormulaApprox,Kiểm thử xấp xỉ hàm nhân P*R (có Commission Rate),12,5,12,4089,0.9997,0.9998,0.9997,20.31,25.95

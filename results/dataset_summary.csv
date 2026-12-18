@@ -1,0 +1,2 @@
+﻿file,rows,columns,size_MB,global_duplicate_rows,duplicate_rows_in_chunks,unique_salespersons,unique_customers,date_min,date_max,total_revenue_usd,avg_sale_price_usd,min_sale_price_usd,max_sale_price_usd,total_commission_usd,max_commission_formula_diff_usd,canonical_make_model_rows,synthetic_cross_make_model_rows
+car_sales_data.csv,2500000,9,223.29,0,0,518657,518251,2022-05-01,2023-05-01,75030446855.0,30012.18,10000.0,50000.0,7502513342.16,0.005,500117,1999883

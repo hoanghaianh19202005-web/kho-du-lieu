@@ -1,0 +1,6 @@
+﻿experiment,criterion,max_depth,min_samples_leaf,ccp_alpha,actual_depth,n_leaves,cv5_f1_macro,train_accuracy,test_accuracy,precision_high,recall_high,f1_high,f1_macro,roc_auc
+TN1,gini,3,50,0.0,3,8,0.7761,0.7904,0.7927,0.8081,0.6546,0.7233,0.7788,0.8457
+TN2,gini,5,50,0.0,5,29,0.7763,0.7907,0.7925,0.8078,0.6547,0.7232,0.7787,0.847
+TN3,gini,8,50,0.0,8,138,0.7736,0.7919,0.7906,0.8045,0.6529,0.7208,0.7767,0.8434
+TN4,entropy,5,50,0.0,5,30,0.7761,0.7907,0.7925,0.8076,0.6549,0.7233,0.7787,0.8463
+TN5_Pruned,gini,5,50,0.02,1,2,0.7761,0.7904,0.7927,0.8081,0.6546,0.7233,0.7788,0.7724

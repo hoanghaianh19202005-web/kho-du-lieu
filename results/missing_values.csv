@@ -1,0 +1,10 @@
+﻿attribute,dtype,missing_count,missing_percent
+Date,str,0,0.0
+Salesperson,str,0,0.0
+Customer Name,str,0,0.0
+Car Make,str,0,0.0
+Car Model,str,0,0.0
+Car Year,int64,0,0.0
+Sale Price,int64,0,0.0
+Commission Rate,float64,0,0.0
+Commission Earned,float64,0,0.0

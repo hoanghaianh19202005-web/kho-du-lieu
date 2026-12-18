@@ -1,0 +1,6 @@
+﻿experiment,model_type,max_depth,min_samples_leaf,actual_depth,n_leaves,cv5_r2,train_r2,test_r2,test_mae_usd,test_rmse_usd
+Baseline_Mean,DummyRegressor (Trung bình),0,298095,0,1,-0.0,0.0,-0.0001,96933.41,232428.84
+Baseline_OLS,LinearRegression (1 biến h1_so_xe),-1,-1,-1,-1,0.898,0.899,0.9014,44795.0,72976.77
+TN1,DecisionTreeRegressor (16 biến),3,50,3,8,0.839,0.8461,0.86,50790.19,86975.95
+TN2,DecisionTreeRegressor (16 biến),5,20,5,29,0.8841,0.8911,0.8933,45471.05,75927.99
+TN3,DecisionTreeRegressor (16 biến),10,5,10,537,0.8834,0.9069,0.8892,45966.52,77371.86

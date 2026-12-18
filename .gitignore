@@ -1,0 +1,18 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS & Editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Derived intermediate datasets (regenerated via code/03_preprocess_and_feature_engineering.py)
+# Ignored to prevent exhausting GitHub Free Git LFS storage/bandwidth quota
+data/processed/*.csv
+!data/processed/.gitkeep

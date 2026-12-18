@@ -1,0 +1,17 @@
+﻿feature,feature_vi,importance,importance_percent
+h1_so_xe,Số xe bán H1,1.0,100.0
+h1_doanh_so,Tổng doanh số H1 (USD),0.0,0.0
+h1_gia_ban_tb,Giá bán trung bình H1 (USD),0.0,0.0
+h1_gia_ban_max,Giá bán cao nhất H1 (USD),0.0,0.0
+h1_gia_ban_std,Độ lệch chuẩn giá bán H1,0.0,0.0
+h1_ty_le_hh_tb,Tỷ lệ hoa hồng TB H1,0.0,0.0
+h1_tong_hoa_hong,Tổng hoa hồng H1 (USD),0.0,0.0
+h1_so_thang_hoat_dong,Số tháng hoạt động H1,0.0,0.0
+h1_so_hang_xe,Số hãng xe đã bán H1,0.0,0.0
+h1_so_dong_xe,Số dòng xe đã bán H1,0.0,0.0
+h1_ty_le_cuoi_tuan,Tỷ lệ bán cuối tuần H1,0.0,0.0
+h1_ty_le_xe_doi_moi,Tỷ lệ xe đời mới (>=2018) H1,0.0,0.0
+h1_ty_le_xe_gia_cao,Tỷ lệ xe giá cao (>=40k) H1,0.0,0.0
+h1_doanh_so_nua_dau,Doanh số 3 tháng đầu H1,0.0,0.0
+h1_doanh_so_nua_sau,Doanh số 3 tháng sau H1,0.0,0.0
+h1_tang_truong_noi_ky,Tăng trưởng nội kỳ H1,0.0,0.0

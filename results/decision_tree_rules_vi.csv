@@ -1,0 +1,9 @@
+﻿rule_if,predicted_class,samples,confidence
+Số xe bán H1 <= 6.50 VÀ Số xe bán H1 <= 4.50 VÀ Số xe bán H1 <= 3.50,Bình thường,27222,0.8798
+Số xe bán H1 <= 6.50 VÀ Số xe bán H1 <= 4.50 VÀ Số xe bán H1 > 3.50,Bình thường,16468,0.7898
+Số xe bán H1 > 6.50 VÀ Số xe bán H1 > 10.50 VÀ Số xe bán H1 > 13.50,Hiệu suất cao,10883,0.9882
+Số xe bán H1 <= 6.50 VÀ Số xe bán H1 > 4.50 VÀ Số xe bán H1 <= 5.50,Bình thường,10767,0.6756
+Số xe bán H1 > 6.50 VÀ Số xe bán H1 <= 10.50 VÀ Số xe bán H1 <= 8.50,Hiệu suất cao,9510,0.5865
+Số xe bán H1 <= 6.50 VÀ Số xe bán H1 > 4.50 VÀ Số xe bán H1 > 5.50,Bình thường,7469,0.5645
+Số xe bán H1 > 6.50 VÀ Số xe bán H1 <= 10.50 VÀ Số xe bán H1 > 8.50,Hiệu suất cao,5632,0.7541
+Số xe bán H1 > 6.50 VÀ Số xe bán H1 > 10.50 VÀ Số xe bán H1 <= 13.50,Hiệu suất cao,4945,0.8888

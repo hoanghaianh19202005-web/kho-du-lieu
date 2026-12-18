@@ -1,0 +1,2 @@
+﻿raw_rows,valid_positive_rows,removed_partial_day_2023_05_01_rows,clean_12m_rows,sampled_transactions,weka_arff_samples,h1_transactions,h2_transactions,salespersons_12m_total,salespersons_h1,salespersons_active_h1_ge3,max_active_months_12m,random_state
+2500000,2500000,6839,2493161,100000,5000,1257680,1235481,518028,372619,116120,12,42
